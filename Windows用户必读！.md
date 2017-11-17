@@ -24,11 +24,10 @@ Windows用户在使用[PyLf](https://github.com/Gsllchb/PyLf)以及其它任何�
             'line_spacing_sigma': 0.1,
             'word_spacing': 10,
             'word_spacing_sigma': 0.1,
-            'is_half_char': lambda c: c.isalpha() or c.isdigit(),
-            'is_end_char': lambda c: c in ('!', '.', '?')
+            'is_half_char': lambda c: c.isdigit() or c in ('！', '.', '？', ',', '，', '。', ' '),
+            'is_end_char': lambda c: c in ('！', '.', '？', ',' , '，', '。')
         }
-        with open("something.txt") as f:
-            text = f.read()
+        text = """your context"""
         images = handwrite(text, template)
         for image in images:
             image.show()
