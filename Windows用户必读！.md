@@ -1,4 +1,3 @@
-# Windows用户必读！
 Windows用户在使用[PyLf](https://github.com/Gsllchb/PyLf)以及其它任何基于[multiprocessing](https://docs.python.org/3.6/library/multiprocessing.html)的module时，均须将代码写成类似于如下形式：
 
     from multiprocessing import freeze_support
